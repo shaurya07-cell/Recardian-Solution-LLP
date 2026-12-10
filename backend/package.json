@@ -4,6 +4,9 @@
   "private": true,
   "type": "module",
   "description": "Express + SQLite backend API for Recardian Solutions LLP",
+  "engines": {
+    "node": ">=20 <25"
+  },
   "scripts": {
     "dev": "nodemon src/server.js",
     "start": "node src/server.js",

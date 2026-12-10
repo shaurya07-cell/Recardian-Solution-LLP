@@ -4,6 +4,15 @@ import { db, initSchemaAndDefaults, logActivity } from '../db/database.js';
 
 initSchemaAndDefaults();
 
+const onlyIfEmpty = process.argv.includes('--if-empty');
+if (onlyIfEmpty) {
+  const count = db.prepare('SELECT COUNT(*) AS count FROM admin_users').get().count;
+  if (count > 0) {
+    console.log(`Admin user already exists (${count}); skipping seed.`);
+    process.exit(0);
+  }
+}
+
 const email = (process.env.ADMIN_EMAIL || '').trim().toLowerCase();
 const password = process.env.ADMIN_PASSWORD || '';
 const name = (process.env.ADMIN_NAME || 'Admin User').trim();

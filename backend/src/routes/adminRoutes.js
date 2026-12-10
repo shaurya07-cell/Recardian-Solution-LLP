@@ -76,8 +76,8 @@ router.post('/login', loginLimiter, async (req, res) => {
   const token = signAdminToken(user);
   res.cookie(ADMIN_COOKIE_NAME, token, {
     httpOnly: true,
-    sameSite: 'lax',
-    secure: config.isProd,
+    sameSite: config.cookieSameSite,
+    secure: config.cookieSecure,
     maxAge: 12 * 60 * 60 * 1000
   });
 
@@ -88,7 +88,11 @@ router.post('/login', loginLimiter, async (req, res) => {
 });
 
 router.post('/logout', (req, res) => {
-  res.clearCookie(ADMIN_COOKIE_NAME, { httpOnly: true, sameSite: 'lax', secure: config.isProd });
+  res.clearCookie(ADMIN_COOKIE_NAME, {
+    httpOnly: true,
+    sameSite: config.cookieSameSite,
+    secure: config.cookieSecure
+  });
   res.json({ ok: true });
 });
 

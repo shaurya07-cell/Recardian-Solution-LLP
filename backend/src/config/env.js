@@ -8,16 +8,26 @@ const backendRoot = path.resolve(__dirname, '../..');
 dotenv.config({ path: path.join(backendRoot, '.env') });
 
 const ephemeralSecret = crypto.randomBytes(32).toString('hex');
+const nodeEnv = process.env.NODE_ENV || 'development';
+const isProd = nodeEnv === 'production';
+const corsOrigins = (process.env.CORS_ORIGIN || 'http://localhost:5173')
+  .split(',')
+  .map((s) => s.trim())
+  .filter(Boolean);
+const hasExternalHttpsOrigin = corsOrigins.some((o) => o.startsWith('https://'));
+const cookieSameSite = (
+  process.env.COOKIE_SAMESITE || (isProd && hasExternalHttpsOrigin ? 'none' : 'lax')
+).toLowerCase();
+const cookieSecure = cookieSameSite === 'none' ? true : isProd && hasExternalHttpsOrigin;
 
 export const config = {
   backendRoot,
   port: Number(process.env.PORT || 4000),
-  nodeEnv: process.env.NODE_ENV || 'development',
-  isProd: process.env.NODE_ENV === 'production',
-  corsOrigins: (process.env.CORS_ORIGIN || 'http://localhost:5173')
-    .split(',')
-    .map((s) => s.trim())
-    .filter(Boolean),
+  nodeEnv,
+  isProd,
+  corsOrigins,
+  cookieSameSite,
+  cookieSecure,
   dbPath: path.resolve(backendRoot, process.env.DB_PATH || './data/recardian.db'),
   uploadsDir: path.resolve(backendRoot, './uploads'),
   jwtSecret: process.env.JWT_SECRET || ephemeralSecret,

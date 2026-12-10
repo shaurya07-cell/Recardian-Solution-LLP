@@ -4,6 +4,12 @@ export function apiUrl(path) {
   return `${API_BASE}${path}`;
 }
 
+export function mediaUrl(path) {
+  if (!path) return '';
+  if (path.startsWith('/uploads/')) return apiUrl(path);
+  return path;
+}
+
 export async function apiFetch(path, options = {}) {
   const isFormData = options.body instanceof FormData;
   const headers = isFormData

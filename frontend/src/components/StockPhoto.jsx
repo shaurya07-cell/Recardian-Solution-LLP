@@ -1,4 +1,5 @@
 import { useSite } from '../context/SiteContext';
+import { mediaUrl } from '../utils/api';
 
 /* STOCK PHOTO - replace with real company photos */
 export function StockPhoto({
@@ -11,8 +12,9 @@ export function StockPhoto({
 }) {
   const { images } = useSite();
 
-  // If imageKey is a direct URL/path (e.g. from /uploads/...), render it directly
-  const directSrc = srcOverride || (imageKey && imageKey.startsWith('/') ? imageKey : null);
+  // If imageKey is a direct URL/path (e.g. from /uploads/...), render it via backend API origin if split-hosted
+  const rawDirect = srcOverride || (imageKey && imageKey.startsWith('/') ? imageKey : null);
+  const directSrc = rawDirect ? mediaUrl(rawDirect) : null;
   const entry = !directSrc && imageKey ? images[imageKey] : null;
 
   const src = directSrc || entry?.file || '/photos/about-office-800.webp';

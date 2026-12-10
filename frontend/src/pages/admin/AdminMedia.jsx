@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import { CopyButton } from '../../components/CopyButton';
-import { apiFetch } from '../../utils/api';
+import { apiFetch, mediaUrl } from '../../utils/api';
 
 export function AdminMedia() {
   const [items, setItems] = useState([]);
@@ -117,7 +117,7 @@ export function AdminMedia() {
         {items.map((m) => (
           <article key={m.id} className="card" style={{ display: 'grid', gap: '10px' }}>
             <img
-              src={m.url}
+              src={mediaUrl(m.url)}
               alt={m.alt_text}
               width={m.width || 800}
               height={m.height || 600}

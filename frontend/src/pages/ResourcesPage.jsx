@@ -4,6 +4,7 @@ import { CtaBand } from '../components/CtaBand';
 import { PageBanner } from '../components/PageBanner';
 import { useSite } from '../context/SiteContext';
 import { useDocumentMeta } from '../hooks/useDocumentMeta';
+import { mediaUrl } from '../utils/api';
 
 export function ResourcesPage() {
   const { content, posts } = useSite();
@@ -68,7 +69,7 @@ export function ResourcesPage() {
                   {post.coverImage && (
                     <div className="step-card__media">
                       {/* STOCK PHOTO - replace with real company photos */}
-                      <img src={post.coverImage} alt={post.title} width="800" height="600" loading="lazy" />
+                      <img src={mediaUrl(post.coverImage)} alt={post.title} width="800" height="600" loading="lazy" />
                     </div>
                   )}
                   <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: '8px' }}>
