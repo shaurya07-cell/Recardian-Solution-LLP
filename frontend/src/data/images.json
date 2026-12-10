@@ -1,0 +1,152 @@
+{
+  "hero-team": {
+    "file": "/photos/hero-team-800.webp",
+    "srcset": "/photos/hero-team-480.webp 480w, /photos/hero-team-800.webp 800w, /photos/hero-team-1200.webp 1200w",
+    "width": 800,
+    "height": 600,
+    "alt": "Colleagues reviewing work together around a laptop at a wooden office desk",
+    "sourceUrl": "https://unsplash.com/photos/four-coworkers-smiling-around-laptop-at-table-Of_m3hMsoAA",
+    "photographer": "Jud Mackrill",
+    "licence": "Unsplash License (free for commercial and non-commercial use)"
+  },
+  "hero-consultation": {
+    "file": "/photos/hero-consultation-800.webp",
+    "srcset": "/photos/hero-consultation-480.webp 480w, /photos/hero-consultation-800.webp 800w, /photos/hero-consultation-1200.webp 1200w",
+    "width": 800,
+    "height": 600,
+    "alt": "Two professionals discussing documents during a calm desk consultation",
+    "sourceUrl": "https://unsplash.com/photos/two-smiling-men-discussing-documents-at-an-office-desk-4Rvy2Nz6RyE",
+    "photographer": "Md Ishak Rahman",
+    "licence": "Unsplash License (free for commercial and non-commercial use)"
+  },
+  "hero-documents": {
+    "file": "/photos/hero-documents-800.webp",
+    "srcset": "/photos/hero-documents-480.webp 480w, /photos/hero-documents-800.webp 800w, /photos/hero-documents-1200.webp 1200w",
+    "width": 800,
+    "height": 600,
+    "alt": "Two people reviewing structured paperwork beside a laptop and mobile phone",
+    "sourceUrl": "https://unsplash.com/photos/two-people-reviewing-documents-at-a-table-MhqUBTxQ3Hw",
+    "photographer": "Olena Kholina",
+    "licence": "Unsplash License (free for commercial and non-commercial use)"
+  },
+  "collage-laptop": {
+    "file": "/photos/collage-laptop-800.webp",
+    "srcset": "/photos/collage-laptop-480.webp 480w, /photos/collage-laptop-800.webp 800w, /photos/collage-laptop-1200.webp 1200w",
+    "width": 800,
+    "height": 600,
+    "alt": "Person working on a laptop at a clean white office desk",
+    "sourceUrl": "https://unsplash.com/photos/person-using-laptop-on-white-wooden-table-iusJ25iYu1c",
+    "photographer": "Tyler Franta",
+    "licence": "Unsplash License (free for commercial and non-commercial use)"
+  },
+  "collage-notes": {
+    "file": "/photos/collage-notes-800.webp",
+    "srcset": "/photos/collage-notes-480.webp 480w, /photos/collage-notes-800.webp 800w, /photos/collage-notes-1200.webp 1200w",
+    "width": 800,
+    "height": 600,
+    "alt": "Hands writing notes in a notebook next to a laptop on a desk",
+    "sourceUrl": "https://unsplash.com/photos/person-writing-in-notebook-at-desk-lbO1iCnbTW0",
+    "photographer": "Vadim Bozhko",
+    "licence": "Unsplash License (free for commercial and non-commercial use)"
+  },
+  "about-office": {
+    "file": "/photos/about-office-800.webp",
+    "srcset": "/photos/about-office-480.webp 480w, /photos/about-office-800.webp 800w, /photos/about-office-1200.webp 1200w",
+    "width": 800,
+    "height": 600,
+    "alt": "Bright, sunlit modern office desk with desktop monitor, laptop, and indoor plant",
+    "sourceUrl": "https://unsplash.com/photos/closeup-photo-of-silver-imac-XLm6-fPwK5Q",
+    "photographer": "Alesia Kazantceva",
+    "licence": "Unsplash License (free for commercial and non-commercial use)"
+  },
+  "who-collab": {
+    "file": "/photos/who-collab-800.webp",
+    "srcset": "/photos/who-collab-480.webp 480w, /photos/who-collab-800.webp 800w, /photos/who-collab-1200.webp 1200w",
+    "width": 800,
+    "height": 600,
+    "alt": "Two colleagues looking at a laptop together in a bright office space",
+    "sourceUrl": "https://unsplash.com/photos/two-colleagues-collaborating-on-a-laptop-in-an-office-1zHJk06hAqw",
+    "photographer": "Vitaly Gariev",
+    "licence": "Unsplash License (free for commercial and non-commercial use)"
+  },
+  "service-it-dev": {
+    "file": "/photos/service-it-dev-800.webp",
+    "srcset": "/photos/service-it-dev-480.webp 480w, /photos/service-it-dev-800.webp 800w, /photos/service-it-dev-1200.webp 1200w",
+    "width": 800,
+    "height": 600,
+    "alt": "Laptop displaying clean software code on a dark editor screen",
+    "sourceUrl": "https://unsplash.com/photos/turned-on-macbook-pro-wit-programming-codes-display-f77Bh3inUpE",
+    "photographer": "Arnold Francisca",
+    "licence": "Unsplash License (free for commercial and non-commercial use)"
+  },
+  "service-network": {
+    "file": "/photos/service-network-800.webp",
+    "srcset": "/photos/service-network-480.webp 480w, /photos/service-network-800.webp 800w, /photos/service-network-1200.webp 1200w",
+    "width": 800,
+    "height": 600,
+    "alt": "Network patch cables connected neatly to office switch equipment",
+    "sourceUrl": "https://unsplash.com/photos/blue-utp-cord-40XgDxBfYXM",
+    "photographer": "Jordan Harrison",
+    "licence": "Unsplash License (free for commercial and non-commercial use)"
+  },
+  "service-handshake": {
+    "file": "/photos/service-handshake-800.webp",
+    "srcset": "/photos/service-handshake-480.webp 480w, /photos/service-handshake-800.webp 800w, /photos/service-handshake-1200.webp 1200w",
+    "width": 800,
+    "height": 600,
+    "alt": "Two people shaking hands across a desk with printed documents",
+    "sourceUrl": "https://unsplash.com/photos/two-people-shaking-hands-over-a-piece-of-paper-4mEyvORkbN0",
+    "photographer": "Amina Atar",
+    "licence": "Unsplash License (free for commercial and non-commercial use)"
+  },
+  "service-banking": {
+    "file": "/photos/service-banking-800.webp",
+    "srcset": "/photos/service-banking-480.webp 480w, /photos/service-banking-800.webp 800w, /photos/service-banking-1200.webp 1200w",
+    "width": 800,
+    "height": 600,
+    "alt": "Reviewing and signing formal application documents at a bright desk",
+    "sourceUrl": "https://unsplash.com/photos/woman-signing-on-white-printer-paper-beside-woman-about-to-touch-the-documents-HJckKnwCXxQ",
+    "photographer": "Gabrielle Henderson",
+    "licence": "Unsplash License (free for commercial and non-commercial use)"
+  },
+  "resource-guide": {
+    "file": "/photos/resource-guide-800.webp",
+    "srcset": "/photos/resource-guide-480.webp 480w, /photos/resource-guide-800.webp 800w, /photos/resource-guide-1200.webp 1200w",
+    "width": 800,
+    "height": 600,
+    "alt": "Laptop, notebook, and mobile phone arranged neatly on a workspace desk",
+    "sourceUrl": "https://unsplash.com/photos/laptop-notebook-phone-and-mug-on-desk-5qk-I8wqBgs",
+    "photographer": "Daniil Komov",
+    "licence": "Unsplash License (free for commercial and non-commercial use)"
+  },
+  "hero-team-wide": {
+    "file": "/photos/hero-team-wide-1600.webp",
+    "srcset": "/photos/hero-team-wide-640.webp 640w, /photos/hero-team-wide-960.webp 960w, /photos/hero-team-wide-1600.webp 1600w",
+    "width": 1600,
+    "height": 900,
+    "alt": "Two colleagues collaborating calmly at a laptop in a bright office",
+    "sourceUrl": "https://unsplash.com/photos/two-colleagues-collaborating-on-a-laptop-in-an-office-1zHJk06hAqw",
+    "photographer": "Vitaly Gariev",
+    "licence": "Unsplash License (free for commercial and non-commercial use)"
+  },
+  "hero-consultation-wide": {
+    "file": "/photos/hero-consultation-wide-1600.webp",
+    "srcset": "/photos/hero-consultation-wide-640.webp 640w, /photos/hero-consultation-wide-960.webp 960w, /photos/hero-consultation-wide-1600.webp 1600w",
+    "width": 1600,
+    "height": 900,
+    "alt": "Two professionals discussing documents during a calm desk consultation",
+    "sourceUrl": "https://unsplash.com/photos/two-smiling-men-discussing-documents-at-an-office-desk-4Rvy2Nz6RyE",
+    "photographer": "Md Ishak Rahman",
+    "licence": "Unsplash License (free for commercial and non-commercial use)"
+  },
+  "hero-documents-wide": {
+    "file": "/photos/hero-documents-wide-1600.webp",
+    "srcset": "/photos/hero-documents-wide-640.webp 640w, /photos/hero-documents-wide-960.webp 960w, /photos/hero-documents-wide-1600.webp 1600w",
+    "width": 1600,
+    "height": 900,
+    "alt": "Professionals reviewing paperwork and laptops together around a bright office table",
+    "sourceUrl": "https://unsplash.com/photos/four-professionals-in-a-business-meeting-around-a-table-_BHlEskTT4c",
+    "photographer": "Vitaly Gariev",
+    "licence": "Unsplash License (free for commercial and non-commercial use)"
+  }
+}

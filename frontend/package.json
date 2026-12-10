@@ -1,0 +1,24 @@
+{
+  "name": "recardian-frontend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "React + Vite + React Router frontend for Recardian Solutions LLP",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build && node scripts/prerender.mjs",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@fontsource/bricolage-grotesque": "^5.1.1",
+    "@fontsource/instrument-sans": "^5.1.1",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.29.0",
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "vite": "^6.0.11"
+  }
+}

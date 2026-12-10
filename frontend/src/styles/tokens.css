@@ -1,0 +1,126 @@
+/* ============================================================================
+   Recardian Solutions LLP — Design Tokens (Fluid 1760px Container, WCAG AA)
+   ============================================================================ */
+
+:root {
+  /* Core Brand Palette */
+  --white: #FFFFFF;
+  --green-50: #F3FAF6;
+  --green-100: #E6F4EC;
+  --green-200: #CFE9DA;
+  --green-500: #3FA672; /* Decorative accents only — never text on white */
+  --green-700: #1F6B4A; /* Buttons, links, active states */
+  --green-900: #0F3D2E; /* Headings */
+  --ink: #14272A;       /* Body text */
+  --brass: #B8862B;     /* Tiny accent only */
+
+  /* Light Theme Semantics */
+  --bg: var(--white);
+  --surface: var(--white);
+  --surface-soft: var(--green-50);
+  --surface-tint: var(--green-100);
+  --surface-card: var(--white);
+  --heading: var(--green-900);
+  --text: var(--ink);
+  --text-muted: #354F49;
+  --accent: var(--green-700);
+  --accent-hover: var(--green-900);
+  --accent-decor: var(--green-500);
+  --border: var(--green-200);
+  --border-strong: #9EC9B1;
+
+  --header-bg: var(--white);
+  --topbar-bg: var(--green-100);
+  --topbar-ink: var(--ink);
+  --hero-panel-bg: linear-gradient(135deg, rgba(255, 255, 255, 0.94) 0%, rgba(243, 250, 246, 0.92) 100%);
+  --scrim-light: linear-gradient(90deg, rgba(243, 250, 246, 0.94) 0%, rgba(230, 244, 236, 0.88) 58%, rgba(230, 244, 236, 0.72) 100%);
+
+  --focus-ring: var(--green-700);
+  --error-ink: #A61B1B;
+  --error-bg: #FDF2F2;
+  --error-border: #E5A9A9;
+  --success-ink: #145337;
+  --success-bg: #EDF8F2;
+  --success-border: #A3D9B8;
+  --warn-ink: #7A4B00;
+  --warn-bg: #FFF8EB;
+  --warn-border: #E7C98F;
+
+  /* 8px Spacing Scale & Fluid Wide Container */
+  --sp-1: 8px;
+  --sp-2: 16px;
+  --sp-3: 24px;
+  --sp-4: 32px;
+  --sp-5: 40px;
+  --sp-6: 48px;
+  --sp-8: 64px;
+  --sp-10: 80px;
+
+  --gutter: clamp(16px, 4vw, 80px);
+  --container: min(100% - (var(--gutter) * 2), 1760px);
+  --section-pad: clamp(64px, 7vw, 144px);
+
+  /* Radii & Shadows */
+  --radius-sm: 12px;
+  --radius-md: 20px;
+  --radius-lg: 28px;
+  --shadow-sm: 0 2px 10px rgba(15, 61, 46, 0.06);
+  --shadow-md: 0 12px 30px rgba(15, 61, 46, 0.1);
+
+  /* Motion (transform, opacity & clip-path only) */
+  --ease: cubic-bezier(0.22, 0.61, 0.36, 1);
+  --dur-fast: 150ms;
+  --dur-mid: 250ms;
+  --dur-slow: 450ms;
+  --dur-hero: 900ms;
+
+  /* Fluid Type Scale */
+  --fs-xs: clamp(0.75rem, 0.72rem + 0.15vw, 0.85rem);
+  --fs-sm: clamp(0.875rem, 0.85rem + 0.18vw, 1rem);
+  --fs-base: clamp(1rem, 0.9rem + 0.3vw, 1.25rem);
+  --fs-lg: clamp(1.125rem, 1.02rem + 0.45vw, 1.45rem);
+  --fs-h3: clamp(1.25rem, 1.1rem + 0.55vw, 1.65rem);
+  --fs-h2: clamp(1.75rem, 1.3rem + 1.8vw, 3rem);
+  --fs-h1: clamp(2.15rem, 1.35rem + 2.8vw, 4.35rem);
+
+  --font-heading: 'Bricolage Grotesque', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-body: 'Instrument Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+
+  --header-offset: 118px;
+}
+
+[data-theme="dark"] {
+  --bg: #0B1914;
+  --surface: #10241D;
+  --surface-soft: #122921;
+  --surface-tint: #17342A;
+  --surface-card: #132A22;
+  --heading: #F2F9F5;
+  --text: #E5F0EA;
+  --text-muted: #B8CEC3;
+  --accent: #68C496;
+  --accent-hover: #216E4C;
+  --accent-decor: #4FB482;
+  --border: #23473A;
+  --border-strong: #326452;
+
+  --header-bg: #0E2019;
+  --topbar-bg: #081410;
+  --topbar-ink: #E5F0EA;
+  --hero-panel-bg: linear-gradient(135deg, rgba(11, 25, 20, 0.94) 0%, rgba(18, 41, 33, 0.92) 100%);
+  --scrim-light: linear-gradient(90deg, rgba(11, 25, 20, 0.94) 0%, rgba(18, 41, 33, 0.88) 58%, rgba(18, 41, 33, 0.72) 100%);
+
+  --focus-ring: #7FD4A8;
+  --error-ink: #FFB4B4;
+  --error-bg: #3A1416;
+  --error-border: #8C3B3E;
+  --success-ink: #9FE5BF;
+  --success-bg: #0E3424;
+  --success-border: #297A57;
+  --warn-ink: #F5CE85;
+  --warn-bg: #33250A;
+  --warn-border: #785819;
+
+  --shadow-sm: 0 2px 10px rgba(0, 0, 0, 0.28);
+  --shadow-md: 0 12px 30px rgba(0, 0, 0, 0.4);
+}

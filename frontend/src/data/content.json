@@ -1,0 +1,552 @@
+{
+  "company": {
+    "name": "Recardian Solutions LLP",
+    "shortTagline": "IT Services & Banking Services",
+    "locationShort": "Rohini, Delhi",
+    "ownerName": "Shishir Shukla",
+    "email": "info@recardiansolutions.com",
+    "phoneDisplay": "+91 9968776694",
+    "phoneHref": "tel:+919968776694",
+    "whatsappHref": "https://wa.me/919968776694",
+    "whatsappEnabled": true,
+    "assistantEnabled": true,
+    "address": "Plot No. 89, 3rd Floor, Block I, Pocket 6, Sector 16, Rohini, Delhi - 110085",
+    "mapEmbedUrl": "https://maps.google.com/maps?q=Sector%2016%2C%20Rohini%2C%20Delhi%20110085&t=&z=15&ie=UTF8&iwloc=&output=embed",
+    "mapDirectionsUrl": "https://www.google.com/maps/search/?api=1&query=Plot+No.+89,+Block+I,+Pocket+6,+Sector+16,+Rohini,+Delhi+110085",
+    "canonicalUrl": "https://recardiansolutions.com",
+    "socialLinks": {
+      "linkedin": "",
+      "facebook": "",
+      "instagram": ""
+    }
+  },
+  "header": {
+    "callLabel": "Call now",
+    "ctaText": "Book a consultation"
+  },
+  "hero": {
+    "eyebrow": "Rohini, Delhi • IT & Banking Support",
+    "primaryCta": "Book a consultation",
+    "secondaryCta": "Explore our services",
+    "slides": [
+      {
+        "id": "who-we-are",
+        "tabLabel": "Who we are",
+        "heading": "Practical IT & banking support, built on clear communication",
+        "description": "Based in Rohini, Delhi, Recardian Solutions LLP works with businesses and individuals looking for dependable technology help and organised banking assistance in one place.",
+        "imageKey": "hero-team"
+      },
+      {
+        "id": "what-we-do",
+        "tabLabel": "What we do",
+        "heading": "Focused IT systems and structured banking documentation help",
+        "description": "From websites, office networks, and cloud setup to account paperwork, KYC coordination, and payment workflows, we help keep everyday operations straightforward.",
+        "imageKey": "hero-consultation"
+      },
+      {
+        "id": "how-we-do-it",
+        "tabLabel": "How we do it",
+        "heading": "Step-by-step guidance from the first call to ongoing support",
+        "description": "We listen carefully to what you need, explain the practical options in plain language, and stay easy to reach by phone, email, or consultation.",
+        "imageKey": "hero-documents"
+      }
+    ],
+    "collageSecondary": ["collage-laptop", "collage-notes"]
+  },
+  "quickFinder": {
+    "prompt": "What do you need help with?",
+    "options": [
+      { "id": "it", "label": "IT support", "target": "/services/it", "serviceValue": "IT services" },
+      { "id": "banking", "label": "Banking support", "target": "/services/banking", "serviceValue": "Banking services" },
+      { "id": "unsure", "label": "Not sure", "target": "/contact?service=Not+sure", "serviceValue": "Not sure" }
+    ]
+  },
+  "about": {
+    "eyebrow": "About Us",
+    "heading": "One calm point of contact for IT and banking support",
+    "lead": "Recardian Solutions LLP is a Rohini, Delhi-based service provider supporting businesses and individuals with everyday technology and banking coordination.",
+    "imageKey": "about-office",
+    "paragraphs": [
+      "Growing organisations and busy individuals often need steady help across both digital tools and formal banking paperwork. Working with one coordinated team saves you from repeating context across separate vendors.",
+      "Whether you are setting up a business website, maintaining office systems, or organising documents for banking processes, we focus on plain explanations and reliable follow-through."
+    ],
+    "expectationsHeading": "What you can expect",
+    "expectations": [
+      "Plain-language scoping so you know the exact steps before any work starts.",
+      "Careful handling of your technical setups and supporting documentation.",
+      "Direct access to our Rohini, Delhi office by phone, email, or scheduled visit."
+    ]
+  },
+  "whoWeAre": {
+    "eyebrow": "Who We Are",
+    "heading": "Built around clarity, care, and reliability",
+    "lead": "A focused service partner in Rohini, Delhi bringing IT systems and banking support together under one roof.",
+    "imageKey": "who-collab",
+    "paragraphs": [
+      "Recardian Solutions LLP operates as a dedicated service partner in Rohini, Delhi, bringing IT services and banking support together under a single, accessible organisation.",
+      "We believe clients deserve honest scoping, clear communication, and attentive follow-through without jargon. Every engagement is approached methodically so both technical and documentation tasks move forward smoothly."
+    ],
+    "valuesHeading": "Our Core Values",
+    "values": [
+      {
+        "name": "Clarity",
+        "description": "We explain requirements, options, and next steps in plain language so you always know where things stand."
+      },
+      {
+        "name": "Care",
+        "description": "We handle every technical setup and documentation checklist with attention to detail and respect for your privacy."
+      },
+      {
+        "name": "Reliability",
+        "description": "We focus on steady, dependable support and clear communication from initial enquiry to ongoing assistance."
+      }
+    ],
+    "showPlaceholders": false,
+    "placeholdersHeading": "Additional Company Credentials (Placeholder — owner to supply)",
+    "placeholdersNote": "No unverified metrics, client names, testimonials, or certifications are published. Replace or remove these placeholders once real materials are ready.",
+    "placeholders": [
+      {
+        "label": "Placeholder — owner to supply",
+        "title": "Client Testimonials",
+        "text": "Space reserved for verified client feedback and project quotes supplied by Recardian Solutions LLP."
+      },
+      {
+        "label": "Placeholder — owner to supply",
+        "title": "Client Logos & Case Summaries",
+        "text": "Space reserved for approved client names, partner logos, or completed engagement summaries."
+      },
+      {
+        "label": "Placeholder — owner to supply",
+        "title": "Registrations & Certifications",
+        "text": "Space reserved for verified LLP registration details, empanelments, or technical certifications."
+      }
+    ]
+  },
+  "howWeWork": {
+    "eyebrow": "How We Work",
+    "heading": "Four straightforward steps from enquiry to support",
+    "lead": "A steady, predictable process designed to keep both technical setups and banking paperwork clear from the first conversation.",
+    "steps": [
+      {
+        "title": "Understand your requirement",
+        "description": "We begin with a focused conversation by phone, email, or in person to hear what you need and gather basic context.",
+        "imageKey": "collage-notes"
+      },
+      {
+        "title": "Plan the next steps",
+        "description": "We outline the practical options, checklists, or technical scope clearly so you can decide comfortably.",
+        "imageKey": "collage-laptop"
+      },
+      {
+        "title": "Carry it out",
+        "description": "We work through the agreed setup or documentation support carefully, keeping you informed at each stage.",
+        "imageKey": "who-collab"
+      },
+      {
+        "title": "Stay in touch",
+        "description": "After completion, we remain available for follow-up questions, adjustments, or ongoing helpdesk care.",
+        "imageKey": "service-handshake"
+      }
+    ]
+  },
+  "ctaBand": {
+    "heading": "Need support with IT systems or banking processes?",
+    "description": "Speak directly with Recardian Solutions LLP in Rohini, Delhi, or send an enquiry to arrange a consultation.",
+    "primaryAction": "Call +91 9968776694",
+    "secondaryAction": "Send an Enquiry",
+    "imageKey": "service-handshake"
+  },
+  "contact": {
+    "eyebrow": "Contact Us",
+    "heading": "Get in touch with Recardian Solutions LLP",
+    "description": "Reach out by phone, email, or the enquiry form below. We welcome enquiries for IT services, banking services, or combined support.",
+    "formHeading": "Send an Enquiry",
+    "formNote": "Fields marked * are required. Your message is sent directly to our enquiry team.",
+    "checklistHeading": "Prepare for your consultation",
+    "checklistNote": "Helpful notes",
+    "checklistItems": [
+      "Briefly describe what you need help with (IT, banking, or both).",
+      "Keep any relevant documents, checklists, or system details handy.",
+      "Note a preferred way and time for us to reach back out to you."
+    ]
+  },
+  "consultation": {
+    "eyebrow": "Consultation Request",
+    "heading": "Request a consultation with Recardian Solutions LLP",
+    "description": "Share your preferred date, time slot, and whether you prefer a phone call or an office visit in Rohini, Delhi. Submitting this form sends a consultation request — our team will confirm availability directly.",
+    "requestNotice": "Please note: this is a consultation request, not an automatically confirmed appointment."
+  },
+  "footer": {
+    "summary": "Service provider for IT services and banking services, based in Rohini, Delhi.",
+    "disclaimer": "Disclaimer: Recardian Solutions LLP is an independent IT services and banking support provider, not a bank, NBFC, or regulated financial institution. We do not accept deposits, sanction loans, or issue financial products directly."
+  },
+  "legal": {
+    "privacy": {
+      "title": "Privacy Policy",
+      "badge": "Recardian Solutions LLP • Privacy Notice",
+      "sections": [
+        {
+          "heading": "1. Information You Share With Us",
+          "body": "When you submit an enquiry or consultation request on this website, we collect only the contact and requirement details you choose to provide, such as your name, phone number, email address (if supplied), service category, preferred consultation slot, and message."
+        },
+        {
+          "heading": "2. How We Use Contact Details",
+          "body": "We use your submitted details solely to respond to your enquiry, coordinate requested phone or office consultations, and deliver agreed IT or banking documentation support. Recardian Solutions LLP does not sell, rent, or trade visitor contact information to third parties."
+        },
+        {
+          "heading": "3. Data Storage, Security & Corrections",
+          "body": "Enquiry and consultation records are retained only for administrative follow-up and service coordination. To request access, correction, or deletion of your submitted contact information, email info@recardiansolutions.com or call +91 9968776694."
+        },
+        {
+          "heading": "4. External Links & Embedded Maps",
+          "body": "Our website includes an embedded map for our Sector 16, Rohini, Delhi office location and an optional WhatsApp contact link. Any interaction with third-party map or messaging platforms is governed by those respective services' privacy practices."
+        }
+      ]
+    },
+    "terms": {
+      "title": "Terms of Use",
+      "badge": "Recardian Solutions LLP • Website Terms",
+      "sections": [
+        {
+          "heading": "1. Website Purpose & Scope",
+          "body": "This website provides general information about the IT services and banking support services offered by Recardian Solutions LLP from Rohini, Delhi. Materials published here are informational in nature and do not constitute a binding commercial offer, statutory legal advice, or regulated financial advice."
+        },
+        {
+          "heading": "2. Service Scoping & Engagement",
+          "body": "Specific deliverables, documentation checklists, responsibilities, and commercial terms are discussed and confirmed directly between Recardian Solutions LLP and the client before work commences."
+        },
+        {
+          "heading": "3. Accuracy of Submitted Information",
+          "body": "Visitors using the enquiry or consultation request forms agree to provide accurate contact details and truthful information about their requirements. Submitting a consultation request does not guarantee an automatic appointment until confirmed by our team."
+        },
+        {
+          "heading": "4. Acceptable Use & Ownership",
+          "body": "You agree not to misuse website forms, attempt automated spam submissions, or interfere with site availability. All branding, custom copy, and service icons presented by Recardian Solutions LLP remain our property unless otherwise stated."
+        }
+      ]
+    },
+    "disclaimer": {
+      "title": "Disclaimer",
+      "badge": "Recardian Solutions LLP • Service Scope Notice",
+      "sections": [
+        {
+          "heading": "1. Independent Service Provider (Non-Bank Status)",
+          "body": "Recardian Solutions LLP is a private IT services and banking support provider. It is not a bank, Non-Banking Financial Company (NBFC), payment aggregator, or regulated financial institution, and does not accept deposits, sanction loans, or issue financial products directly."
+        },
+        {
+          "heading": "2. Banking Support & Institutional Decisions",
+          "body": "Our banking services focus on documentation preparation, KYC checklist organisation, digital payment workflow coordination, and operational process advisory. All account approvals, credit underwriting, loan sanctions, and regulatory compliance decisions rest solely with the respective banks or financial institutions."
+        },
+        {
+          "heading": "3. General Operational Information",
+          "body": "Guides, FAQs, and service descriptions on this site are provided for general informational clarity. Clients requiring statutory audit, tax representation, or regulated legal opinions should consult an appropriately licensed professional."
+        }
+      ]
+    }
+  },
+  "seo": {
+    "home": {
+      "title": "Recardian Solutions LLP | IT Services & Banking Services in Rohini, Delhi",
+      "description": "Recardian Solutions LLP is a service provider for IT services and banking services based in Rohini, Delhi. Call +91 9968776694 or email info@recardiansolutions.com."
+    },
+    "about": {
+      "title": "About Us | Recardian Solutions LLP",
+      "description": "Learn about Recardian Solutions LLP, a Rohini, Delhi-based service provider offering IT services and banking support."
+    },
+    "services": {
+      "title": "Our Services | Recardian Solutions LLP",
+      "description": "Explore our IT services and banking support services in Rohini, Delhi."
+    },
+    "servicesIt": {
+      "title": "IT Services | Recardian Solutions LLP",
+      "description": "Website and software development, network support, cybersecurity, cloud setup, and helpdesk services in Rohini, Delhi."
+    },
+    "servicesBanking": {
+      "title": "Banking Services | Recardian Solutions LLP",
+      "description": "Account opening documentation, loan application assistance, KYC support, digital banking setup, and financial process advisory."
+    },
+    "whoWeAre": {
+      "title": "Who We Are | Recardian Solutions LLP",
+      "description": "Discover how Recardian Solutions LLP approaches client work with clarity, care, and reliability."
+    },
+    "howWeWork": {
+      "title": "How We Work | Recardian Solutions LLP",
+      "description": "Four straightforward steps from understanding your requirement to ongoing support."
+    },
+    "resources": {
+      "title": "Resources & Guides | Recardian Solutions LLP",
+      "description": "Practical notes and guides from Recardian Solutions LLP on IT readiness and banking documentation."
+    },
+    "faq": {
+      "title": "Frequently Asked Questions | Recardian Solutions LLP",
+      "description": "Common questions about starting an enquiry, service areas, and contacting Recardian Solutions LLP."
+    },
+    "contact": {
+      "title": "Contact Us | Recardian Solutions LLP",
+      "description": "Contact Recardian Solutions LLP at Plot No. 89, Sector 16, Rohini, Delhi - 110085. Call +91 9968776694 or send an enquiry."
+    },
+    "bookConsultation": {
+      "title": "Book a Consultation | Recardian Solutions LLP",
+      "description": "Submit a consultation request for IT services or banking support with Recardian Solutions LLP in Rohini, Delhi."
+    }
+  },
+  "services": [
+    {
+      "slug": "website-and-software-development",
+      "category": "it",
+      "icon": "browser-code",
+      "imageKey": "service-it-dev",
+      "title": "Website and software development",
+      "shortDescription": "Clean business websites and tailored software built for everyday reliability and straightforward updates.",
+      "overview": "We help businesses build practical websites and lightweight internal tools tailored to how their team actually works, keeping maintenance simple and predictable.",
+      "includes": [
+        "Responsive business websites structured for clarity and accessibility",
+        "Custom forms, workflow utilities, and internal web tools",
+        "Content structure planning and basic search-engine readiness",
+        "Handover guidance so your team can manage routine updates"
+      ],
+      "faqs": [
+        { "q": "Can you update or redesign an existing business website?", "a": "Yes, we can review your current setup and plan a clean refresh or rebuild based on your requirements." },
+        { "q": "What should I share before starting?", "a": "Share the purpose of the website or software, any reference pages you like, and what content you already have ready." }
+      ]
+    },
+    {
+      "slug": "network-and-infrastructure-support",
+      "category": "it",
+      "icon": "network-nodes",
+      "imageKey": "service-network",
+      "title": "Network and infrastructure support",
+      "shortDescription": "Practical setup and troubleshooting for office networks, workstations, and shared hardware.",
+      "overview": "Reliable local connectivity and organised workstation setups prevent daily slowdowns. We assist small and growing offices with structured network planning and troubleshooting.",
+      "includes": [
+        "Office Wi-Fi, router, and wired LAN arrangement",
+        "Workstation, printer, and shared peripheral setup",
+        "Connectivity diagnostics and everyday fault troubleshooting",
+        "Basic hardware and cabling organisation guidance"
+      ],
+      "faqs": [
+        { "q": "Do you support small offices in and around Rohini, Delhi?", "a": "Yes, our office is in Sector 16, Rohini, Delhi, and we coordinate both remote and on-site assistance depending on scope." },
+        { "q": "Can you help organise messy office cabling or shared printers?", "a": "Yes, sharing your office layout and device count helps us plan practical next steps." }
+      ]
+    },
+    {
+      "slug": "cybersecurity-and-data-protection",
+      "category": "it",
+      "icon": "shield-lock",
+      "imageKey": "collage-laptop",
+      "title": "Cybersecurity and data protection",
+      "shortDescription": "Sensible access hygiene, backup routines, and basic safeguards to help protect company data.",
+      "overview": "Practical protection starts with clear access habits, dependable backups, and sensible device configuration rather than complicated jargon.",
+      "includes": [
+        "Device and account access hygiene checks (passwords, two-factor authentication)",
+        "Structured data backup routines for key files",
+        "Basic endpoint and browser safety configuration",
+        "Plain-language guidance for staff on phishing and everyday risks"
+      ],
+      "faqs": [
+        { "q": "Is this suitable for a small team without a dedicated IT person?", "a": "Yes, our guidance is written in plain language so everyday teams can follow practical habits easily." },
+        { "q": "Can you review how our office backs up files?", "a": "Yes, we can review your current storage setup and recommend straightforward backup routines." }
+      ]
+    },
+    {
+      "slug": "cloud-setup-and-it-consulting",
+      "category": "it",
+      "icon": "cloud-connect",
+      "imageKey": "about-office",
+      "title": "Cloud setup and IT consulting",
+      "shortDescription": "Clear guidance on choosing, configuring, and organising cloud tools that suit your team size.",
+      "overview": "We help organisations choose and configure cloud email, shared document drives, and hosting tools cleanly without paying for unused complexity.",
+      "includes": [
+        "Business email and shared workspace setup",
+        "Structured folder permissions and team access organisation",
+        "Domain, DNS, and web hosting coordination",
+        "Practical IT planning before upgrading tools or systems"
+      ],
+      "faqs": [
+        { "q": "Can you help move our team to business email on our own domain?", "a": "Yes, we help set up and organise domain-based email accounts cleanly." },
+        { "q": "Do you recommend tools based on our actual team size?", "a": "Yes, we focus on straightforward tools that fit your daily workflow and requirements." }
+      ]
+    },
+    {
+      "slug": "ongoing-maintenance-and-helpdesk",
+      "category": "it",
+      "icon": "headset-check",
+      "imageKey": "who-collab",
+      "title": "Ongoing maintenance and helpdesk",
+      "shortDescription": "Steady day-to-day technical support and routine checks to keep office systems running smoothly.",
+      "overview": "When small technical issues crop up during the workday, having a familiar point of contact keeps things moving calmly.",
+      "includes": [
+        "Routine software updates and system health checks",
+        "Troubleshooting day-to-day workstation and email issues",
+        "Website content and minor maintenance updates",
+        "Direct phone and email support coordination"
+      ],
+      "faqs": [
+        { "q": "Can we ask for one-off help before deciding on ongoing support?", "a": "Yes, you can engage us for a single requirement or discuss ongoing support afterwards." },
+        { "q": "How do we raise a support request?", "a": "Reach out by phone, email, or the enquiry form with a brief description of the issue." }
+      ]
+    },
+    {
+      "slug": "account-opening-and-documentation-support",
+      "category": "banking",
+      "icon": "folder-doc",
+      "imageKey": "service-banking",
+      "title": "Account opening and documentation support",
+      "shortDescription": "Organised checklist preparation and form coordination to help get account paperwork in order.",
+      "overview": "Opening a business or personal account often involves gathering several supporting records. We help you organise checklists and paperwork clearly beforehand. Note: Recardian Solutions LLP is a support service provider, not a bank.",
+      "includes": [
+        "Document checklist review before submission",
+        "Organising identity, address, and business registration papers",
+        "Form-filling coordination and completeness checks",
+        "Follow-up tracking notes for your records"
+      ],
+      "faqs": [
+        { "q": "Does Recardian Solutions LLP open bank accounts directly?", "a": "No. Recardian Solutions LLP is not a bank; we provide documentation preparation and process support while accounts are opened directly with financial institutions." },
+        { "q": "What should I keep ready for an enquiry?", "a": "Let us know whether the requirement is personal or business-related so we can outline a checklist." }
+      ]
+    },
+    {
+      "slug": "loan-and-credit-application-assistance",
+      "category": "banking",
+      "icon": "doc-summary",
+      "imageKey": "hero-consultation",
+      "title": "Loan and credit application assistance",
+      "shortDescription": "Structured help assembling supporting records and keeping application files complete.",
+      "overview": "Incomplete paperwork slows down credit reviews. We assist clients in compiling organised supporting documents and preparing clean application files. Credit approval always rests with the lending institution.",
+      "includes": [
+        "Compiling supporting financial and identity documentation",
+        "Checking application forms for missing entries",
+        "Organising business profile summaries and annexures",
+        "Coordinating follow-up document requests"
+      ],
+      "faqs": [
+        { "q": "Do you sanction or guarantee loans?", "a": "No. We are not a bank or NBFC and do not sanction loans or guarantee outcomes; we assist with documentation and file preparation." },
+        { "q": "Can businesses and individuals both enquire?", "a": "Yes, reach out with a brief overview of your requirement and we will explain how we can assist." }
+      ]
+    },
+    {
+      "slug": "kyc-and-compliance-support",
+      "category": "banking",
+      "icon": "id-verify",
+      "imageKey": "hero-documents",
+      "title": "KYC and compliance support",
+      "shortDescription": "Step-by-step guidance on updating KYC documents and keeping routine verification files current.",
+      "overview": "Periodic KYC updates and verification requests can be confusing when multiple records are involved. We help organise the required documents neatly and step by step.",
+      "includes": [
+        "Guidance on standard KYC update checklists",
+        "Checking consistency across supporting identity and address records",
+        "Preparing organised document sets for submission",
+        "Tracking routine verification paperwork"
+      ],
+      "faqs": [
+        { "q": "Can you help check whether our document copies match before submission?", "a": "Yes, we help review completeness and consistency across your checklist items." },
+        { "q": "How do I start?", "a": "Call us or send an enquiry noting that you need KYC documentation support." }
+      ]
+    },
+    {
+      "slug": "digital-banking-and-payment-solutions",
+      "category": "banking",
+      "icon": "card-mobile",
+      "imageKey": "resource-guide",
+      "title": "Digital banking and payment solutions",
+      "shortDescription": "Practical assistance setting up everyday digital payment workflows and online banking tools.",
+      "overview": "We guide small businesses and individuals on organising everyday digital payment collection, online banking hygiene, and reconciliation workflows.",
+      "includes": [
+        "Guidance on setting up digital payment collection workflows",
+        "Organising recurring payment and settlement tracking habits",
+        "Coordinating documentation for merchant payment setups",
+        "Basic digital safety practices for everyday banking tools"
+      ],
+      "faqs": [
+        { "q": "Can you help both with the technical website side and payment documentation?", "a": "Yes, because we cover both IT and banking support, we can coordinate both sides together." },
+        { "q": "Do you hold or process client funds?", "a": "No. Recardian Solutions LLP does not hold funds or operate as a payment institution." }
+      ]
+    },
+    {
+      "slug": "financial-process-advisory",
+      "category": "banking",
+      "icon": "compass-ledger",
+      "imageKey": "service-handshake",
+      "title": "Financial process advisory",
+      "shortDescription": "Clear, non-jargon guidance to help businesses organise recurring financial administration tasks.",
+      "overview": "We work with business owners to structure day-to-day billing records, vendor payment checklists, and banking coordination workflows so routine administration stays orderly.",
+      "includes": [
+        "Organising recurring banking and payment administration checklists",
+        "Structuring simple record-keeping workflows for small teams",
+        "Preparing document trails for smoother routine coordination",
+        "Practical advisory tailored to everyday operational needs"
+      ],
+      "faqs": [
+        { "q": "Is this investment or tax advice?", "a": "No, this covers operational financial workflow and documentation organisation; consult a licensed CA or advisor for statutory tax or investment advice." },
+        { "q": "Who is this most useful for?", "a": "Small businesses and individuals who want cleaner day-to-day banking documentation and workflow habits." }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "category": "General",
+      "question": "How do I start an enquiry with Recardian Solutions LLP?",
+      "answer": "You can call us on +91 9968776694, email info@recardiansolutions.com, use the Enquiry form on the Contact page, or submit a Consultation Request with your preferred date and mode."
+    },
+    {
+      "category": "Services",
+      "question": "Which services do you offer?",
+      "answer": "We offer two service lines: IT services (website and software development, network support, cybersecurity hygiene, cloud consulting, and ongoing helpdesk) and banking support services (account documentation, loan application assistance, KYC coordination, digital payment workflows, and financial process advisory)."
+    },
+    {
+      "category": "Services",
+      "question": "Can we ask for help with both IT and banking support together?",
+      "answer": "Yes. Many businesses need both digital setup and banking paperwork assistance. Select 'Both' or 'Not sure' in our enquiry form and describe what you need."
+    },
+    {
+      "category": "General",
+      "question": "How are scope and terms agreed before starting work?",
+      "answer": "After discussing your requirement, we outline the practical steps, required documents or access, and agreed commercial scope directly with you before any work starts."
+    },
+    {
+      "category": "Banking Support",
+      "question": "Is Recardian Solutions LLP a bank or financial institution?",
+      "answer": "No. Recardian Solutions LLP is a private IT and banking support service provider. We do not accept deposits, sanction loans, or issue financial products directly."
+    },
+    {
+      "category": "Contact & Visits",
+      "question": "Where is your office located and how can I visit?",
+      "answer": "Our office is at Plot No. 89, 3rd Floor, Block I, Pocket 6, Sector 16, Rohini, Delhi - 110085. Please call, email, or submit a consultation request before visiting so we can coordinate a suitable time."
+    },
+    {
+      "category": "Contact & Visits",
+      "question": "Can we discuss our requirement over a phone call first?",
+      "answer": "Yes. You can call +91 9968776694 directly or choose 'Phone call' as your preferred mode when submitting a Consultation Request."
+    }
+  ],
+  "posts": [
+    {
+      "slug": "prepare-for-it-and-banking-consultation",
+      "title": "How to Prepare for an IT or Banking Support Consultation",
+      "category": "Guides",
+      "excerpt": "A short checklist to help you organise your goals, system details, and supporting documents before your initial conversation with our team.",
+      "coverImage": "/photos/resource-guide-800.webp",
+      "publishedAt": "2026-12-09",
+      "body": [
+        "Whether you are planning a business website upgrade, sorting out office connectivity, or organising records for a banking process, a few minutes of preparation makes your first consultation much more productive.",
+        "1. Write down your core goal in one or two sentences: Note what you want to resolve or set up first—such as a company website, domain email, office Wi-Fi troubleshooting, KYC updates, or loan application paperwork.",
+        "2. Gather existing references or checklists: For IT support, keep track of your current domain name, hosting or email provider, and the number of devices involved. For banking support, keep any existing institution checklist or reference list nearby so we can check what is already in order.",
+        "3. Choose how you prefer to connect: Let us know via the Contact or Book Consultation page whether a phone call works best or whether you would like to request an in-person meeting at our Sector 16, Rohini, Delhi office."
+      ]
+    }
+  ],
+  "assistant": {
+    "name": "Reca",
+    "roleLabel": "AI assistant",
+    "greetingBubble": "Hi, I can help with IT and banking support questions.",
+    "welcomeMessage": "Hello! I'm Reca, the AI assistant for Recardian Solutions LLP. Ask me about our IT services, banking documentation support, or how to reach our team.",
+    "disclaimer": "AI assistant. Please don't share passwords, OTPs, or card/account numbers.",
+    "quickReplies": [
+      "IT support",
+      "Banking support",
+      "Talk to the team"
+    ],
+    "inputPlaceholder": "Ask a question about IT or banking support...",
+    "offlineFallback": "The AI assistant is unavailable right now. You can reach our team directly using Call, WhatsApp, or Email below."
+  }
+}

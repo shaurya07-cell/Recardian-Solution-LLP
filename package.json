@@ -1,0 +1,17 @@
+{
+  "name": "recardian-solutions",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Recardian Solutions LLP — Multi-page website (React + Vite) and Admin Dashboard API (Express + SQLite)",
+  "scripts": {
+    "dev": "concurrently -n FRONTEND,BACKEND -c green,cyan \"npm --prefix frontend run dev\" \"npm --prefix backend run dev\"",
+    "build": "npm --prefix frontend run build",
+    "start": "npm --prefix backend run start",
+    "seed:admin": "npm --prefix backend run seed:admin",
+    "seed:demo": "npm --prefix backend run seed:demo",
+    "install:all": "npm install && npm --prefix frontend install && npm --prefix backend install"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
