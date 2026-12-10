@@ -119,7 +119,7 @@ export function ConsultationForm({ defaultService = '' }) {
         }
       });
     } catch (err) {
-      if (err.status === 400) {
+      if (err.status === 400 || err.isUserReadable) {
         setFallbackError(err.message);
       } else {
         setFallbackError(
