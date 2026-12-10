@@ -125,10 +125,13 @@ The public site renders immediately using bundled `frontend/src/data/content.jso
 
 *(Or upload `frontend/dist/` directly to Hostinger `public_html` / Cloudflare Pages with `VITE_DISABLE_ADMIN=true`.)*
 
-### Option C: ₹0 Split-Host (Frontend on Vercel + Backend on Render)
-1. **Deploy Backend on Render:** Create a **Blueprint** (uses `render.yaml`) or a **Web Service** on Render (`https://dashboard.render.com`) pointing to `backend/`, Build Command `npm install`, Start Command `node src/scripts/seedAdmin.js --if-empty && npm start`, Health Check `/api/health`.
-2. Set Render env vars: `NODE_ENV=production`, `COOKIE_SAMESITE=none`, `CORS_ORIGIN=https://<your-vercel-domain>.vercel.app`, `JWT_SECRET`, `ADMIN_EMAIL`, `ADMIN_PASSWORD`, `GEMINI_API_KEY`.
-3. **Connect Frontend on Vercel:** In Vercel Project Settings -> Environment Variables, set `VITE_DISABLE_ADMIN=false` and `VITE_API_URL=https://<your-render-service>.onrender.com`, then **Redeploy** Vercel.
+### Option C: ₹0 Split-Host on Render (Static Frontend + Node Backend + Hostinger Domain)
+1. In **Render Dashboard (`https://dashboard.render.com`) -> `+ New` -> `Blueprint`**, connect `shaurya07-cell/Recardian-Solution-LLP` (grant repository access in Render's GitHub App permissions if needed).
+2. `render.yaml` deploys both services automatically:
+   - `recardian-backend` (Node Web Service, `plan: free`, `COOKIE_SAMESITE=none`, auto-seeded admin via `--if-empty`)
+   - `recardian-frontend` (Static Site, `plan: free`, `VITE_API_URL` auto-linked to `recardian-backend`)
+3. Fill in the prompted secrets (`ADMIN_EMAIL`, `ADMIN_PASSWORD`, `GEMINI_API_KEY`, `VITE_WEB3FORMS_ACCESS_KEY`). If Render assigns a suffix URL to `recardian-frontend` before connecting your domain, add it to `CORS_ORIGIN` on `recardian-backend`.
+4. To connect **`recardiansolutions.com`**: open `recardian-frontend` -> **Settings -> Custom Domains**, add `recardiansolutions.com` and `www.recardiansolutions.com`, and copy Render's `A` / `CNAME` records into Hostinger DNS *(leave MX/SPF/DKIM email records untouched)*.
    - *Note:* Render Free spins down after 15 minutes of inactivity (~30–50s wake-up) and uses an ephemeral filesystem (resets `recardian.db` and `uploads/` on redeploy/sleep unless a paid Render Disk is attached).
 
 ---

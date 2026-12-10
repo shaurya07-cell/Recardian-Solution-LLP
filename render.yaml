@@ -19,7 +19,7 @@ services:
       - key: JWT_EXPIRES_IN
         value: 12h
       - key: CORS_ORIGIN
-        sync: false
+        value: https://recardiansolutions.com,https://www.recardiansolutions.com,https://recardian-frontend.onrender.com
       - key: ADMIN_EMAIL
         sync: false
       - key: ADMIN_PASSWORD
@@ -30,3 +30,24 @@ services:
         sync: false
       - key: GEMINI_MODEL
         value: gemini-2.5-flash
+
+  - type: web
+    name: recardian-frontend
+    runtime: static
+    rootDir: frontend
+    buildCommand: npm install && npm run build
+    staticPublishPath: ./dist
+    routes:
+      - type: rewrite
+        source: /*
+        destination: /index.html
+    envVars:
+      - key: VITE_DISABLE_ADMIN
+        value: "false"
+      - key: VITE_API_URL
+        fromService:
+          type: web
+          name: recardian-backend
+          envVarKey: RENDER_EXTERNAL_URL
+      - key: VITE_WEB3FORMS_ACCESS_KEY
+        sync: false
