@@ -61,10 +61,12 @@ The public site renders immediately using bundled `frontend/src/data/content.jso
 - `JWT_EXPIRES_IN` — Session duration (default `12h`)
 - `ADMIN_EMAIL`, `ADMIN_PASSWORD`, `ADMIN_NAME` — Used by `npm run seed:admin`
 - `SMTP_HOST`, `SMTP_PORT`, `SMTP_SECURE`, `SMTP_USER`, `SMTP_PASS`, `SMTP_FROM`, `NOTIFY_EMAIL` — Optional Hostinger SMTP settings (`smtp.hostinger.com`, port `465`, SSL). If omitted, enquiries and consultation requests are still saved in SQLite and visible in `/admin`.
+- `GEMINI_API_KEY`, `GEMINI_MODEL` — Optional server-side Google Gemini API key (default `gemini-2.5-flash`) for the **Reca** AI assistant (`POST /api/chat`). If omitted, the widget falls back to direct contact links.
 
 ### `frontend/.env` (see `frontend/.env.example`)
 - `VITE_API_URL` — Leave empty in local dev (Vite proxies `/api` to `:4000`); set to your backend origin in split-host production.
 - `VITE_DISABLE_ADMIN` — Set to `true` when deploying static frontend-only without a backend host.
+- `VITE_WEB3FORMS_ACCESS_KEY` — Optional public Web3Forms access key for instant form email delivery (can also be configured directly in `/admin/settings`).
 
 ---
 
@@ -119,14 +121,16 @@ The public site renders immediately using bundled `frontend/src/data/content.jso
 
 ---
 
-## 6. Items Marked `TODO: OWNER TO CONFIRM`
+## 6. AI Assistant & Form Notifications
 
-- All 10 service descriptions, "what this may include" lists, and service FAQs
-- "How we work" 4-step descriptions
-- FAQ questions and answers
-- "Prepare for your consultation" checklist items
-- WhatsApp link usage (`https://wa.me/919968776694`)
-- Legal pages (`/privacy-policy`, `/terms`, `/disclaimer` — marked `DRAFT - to be reviewed by the owner / a lawyer`) and footer banking disclaimer wording
-- Sample Resources article (`Sample Post (Owner to Delete)`) and `Who We Are` credential placeholders
-#   R e c a r d i a n - S o l u t i o n - L L P  
- 
+- **Reca AI Assistant:** Lazy-loaded client-side widget (`AssistantWidget.jsx`) featuring a 3D Three.js mascot (`RobotAvatar3D.jsx`) with a static 2D SVG fallback for `prefers-reduced-motion` or missing WebGL. Server-side `POST /api/chat` loads `backend/src/assistant/systemPrompt.txt` plus live SQLite CMS content and can be toggled on/off in `/admin/settings`.
+- **Enquiry & Consultation Delivery:** Submissions always persist in SQLite (`/admin/enquiries` and `/admin/consultations`), and send notifications via **Web3Forms** (key set in `/admin/settings` or `frontend/.env`) and/or **SMTP** (`backend/.env`).
+
+---
+
+## 7. Owner Checklist Before Launch
+
+- Set `GEMINI_API_KEY` in `backend/.env` (or disable **Enable AI assistant** in `/admin/settings`).
+- Set your **Web3Forms Access Key** in `/admin/settings` (or configure Hostinger SMTP in `backend/.env`).
+- Confirm WhatsApp Business usage on `https://wa.me/919968776694` (toggleable in `/admin/settings`).
+- Replace stock photography (`STOCK PHOTO - replace with real company photos`) via `/admin/media` when real company photos are ready.
