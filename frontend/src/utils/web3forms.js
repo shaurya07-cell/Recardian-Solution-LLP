@@ -17,17 +17,22 @@ export async function submitFormWithWeb3Forms({
   let web3Sent = false;
   let lastError = null;
 
-  try {
-    await apiFetch(backendPath, {
-      method: 'POST',
-      body: JSON.stringify(backendPayload)
-    });
-    backendSaved = true;
-  } catch (err) {
-    if (err?.status === 400) {
-      throw err;
+  const isStaticMode =
+    import.meta.env.VITE_DISABLE_ADMIN === 'true' && !import.meta.env.VITE_API_URL;
+
+  if (!isStaticMode) {
+    try {
+      await apiFetch(backendPath, {
+        method: 'POST',
+        body: JSON.stringify(backendPayload)
+      });
+      backendSaved = true;
+    } catch (err) {
+      if (err?.status === 400) {
+        throw err;
+      }
+      lastError = err;
     }
-    lastError = err;
   }
 
   const accessKey = String(web3formsKey || import.meta.env.VITE_WEB3FORMS_ACCESS_KEY || '').trim();

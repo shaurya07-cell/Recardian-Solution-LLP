@@ -37,6 +37,13 @@ export function SiteProvider({ children }) {
   }, []);
 
   const refreshSiteData = useCallback(async () => {
+    const isStaticMode =
+      import.meta.env.VITE_DISABLE_ADMIN === 'true' && !import.meta.env.VITE_API_URL;
+    if (isStaticMode) {
+      setBackendOnline(false);
+      return;
+    }
+
     try {
       const [contentRes, servicesRes, faqsRes, postsRes] = await Promise.all([
         apiFetch('/api/content'),

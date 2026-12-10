@@ -114,10 +114,16 @@ The public site renders immediately using bundled `frontend/src/data/content.jso
 2. Host `backend/` on a Node-capable server (VPS / Hostinger Node / Render / Railway) with persistent storage for `backend/data/recardian.db` and `backend/uploads/`.
 3. Set `NODE_ENV=production`, a strong `JWT_SECRET`, `CORS_ORIGIN=https://recardiansolutions.com`, and SMTP credentials in `backend/.env`. Run `npm run seed:admin` and `npm start`.
 
-### Option B: Frontend-Only Static Hosting (Dashboard Disabled)
-1. In `frontend/.env`, set `VITE_DISABLE_ADMIN=true` and leave `VITE_API_URL=` empty.
-2. Run `cd frontend && npm run build`.
-3. Upload `frontend/dist/` directly to static hosting (Hostinger `public_html`, Netlify, Cloudflare Pages). Forms automatically show direct `mailto:info@recardiansolutions.com` and `tel:+919968776694` fallback links.
+### Option B: ₹0 Free Hosting on Vercel (Static Site + Web3Forms + Gemini Chat Serverless)
+1. In **Vercel -> Add New -> Project**, import the GitHub repo and set **Root Directory** to `frontend`.
+2. Add environment variables in Vercel Project Settings:
+   - `VITE_DISABLE_ADMIN=true`
+   - `VITE_WEB3FORMS_ACCESS_KEY=your_web3forms_access_key`
+   - `GEMINI_API_KEY=your_gemini_api_key` *(optional, enables the Reca AI assistant via `frontend/api/chat.js`)*
+   - `GEMINI_MODEL=gemini-2.5-flash`
+3. Deploy — `frontend/vercel.json` serves all 26 prerendered pages (`cleanUrls: true`), `sitemap.xml`, SPA fallbacks, and `/api/chat`. Enquiries go straight to your inbox via Web3Forms.
+
+*(Or upload `frontend/dist/` directly to Hostinger `public_html` / Cloudflare Pages with `VITE_DISABLE_ADMIN=true`.)*
 
 ---
 
