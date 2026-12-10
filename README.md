@@ -128,3 +128,5 @@ The public site renders immediately using bundled `frontend/src/data/content.jso
 - WhatsApp link usage (`https://wa.me/919968776694`)
 - Legal pages (`/privacy-policy`, `/terms`, `/disclaimer` — marked `DRAFT - to be reviewed by the owner / a lawyer`) and footer banking disclaimer wording
 - Sample Resources article (`Sample Post (Owner to Delete)`) and `Who We Are` credential placeholders
+#   R e c a r d i a n - S o l u t i o n - L L P  
+ 
